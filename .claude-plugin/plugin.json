@@ -1,0 +1,8 @@
+{
+  "name": "diataxis",
+  "description": "Documentation commands following the Diataxis framework (Tutorials, How-To, Reference, Explanation)",
+  "version": "0.0.1",
+  "author": {
+    "name": "Alex Afshar"
+  }
+}
